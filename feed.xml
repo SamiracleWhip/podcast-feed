@@ -3,7 +3,7 @@
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>My Podcast</title>
+    <title>kawaonly</title>
     <link>https://samiraclewhip.github.io/podcast-feed</link>
     <description>A personalized AI-generated podcast.</description>
     <language>en</language>
@@ -13,18 +13,30 @@
     <!-- Show artwork -->
     <image>
       <url>https://samiraclewhip.github.io/podcast-feed/cover-art.png</url>
-      <title>My Podcast</title>
+      <title>kawaonly</title>
       <link>https://samiraclewhip.github.io/podcast-feed</link>
     </image>
     <itunes:image href="https://samiraclewhip.github.io/podcast-feed/cover-art.png"/>
 
     <!-- Podcast player metadata -->
-    <itunes:author>My Podcast</itunes:author>
+    <itunes:author>kawaonly</itunes:author>
     <itunes:summary>A personalized AI-generated podcast.</itunes:summary>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
 
+    
+    <item>
+      <title>Iran-US Ceasefire: Already Cracking?</title>
+      <description>A 2-minute briefing on the fragile US-Iran ceasefire, Israel's strikes on Lebanon, and Trump's tariff threats.</description>
+      <pubDate>Thu, 09 Apr 2026 10:45:16 GMT</pubDate>
+      <enclosure url="https://samiraclewhip.github.io/podcast-feed/episodes/2026-04-09-182642.mp3"
+                 length="1557165"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">https://samiraclewhip.github.io/podcast-feed/episodes/2026-04-09-182642.mp3</guid>
+      <itunes:duration>1:37</itunes:duration>
+      <itunes:summary>A 2-minute briefing on the fragile US-Iran ceasefire, Israel's strikes on Lebanon, and Trump's tariff threats.</itunes:summary>
+    </item>
     
     <item>
       <title>Iran-US Ceasefire: Already Cracking?</title>
